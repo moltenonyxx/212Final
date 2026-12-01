@@ -2080,7 +2080,7 @@ MonoBehaviour:
   gun: {fileID: 859668213}
   bullet: {fileID: 3714032343966135863, guid: ba66f5f1262ac1a41aeb1da5a7ed8858, type: 3}
   staminaSlider: {fileID: 1921808891}
-  rotateSpeed: 300
+  rotateSpeed: 180
 --- !u!4 &1542819032
 Transform:
   m_ObjectHideFlags: 0

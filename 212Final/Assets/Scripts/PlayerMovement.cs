@@ -10,6 +10,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float maxStamina = 100f;
     float currentStamina;
     bool isSprinting;
+    private Camera cam;
     [SerializeField] float stamDrain = 5f;
     [SerializeField] float stamRegen = 2.5f;
     [SerializeField] float stamRegenDelay = 1.2f;
@@ -45,6 +46,11 @@ public class PlayerMovement : MonoBehaviour
         MovePlayer();
         StaminaBar();
         OnRotate();
+        Vector3 mousePos = (Vector2)cam.ScreenToWorldPoint(Input.mousePosition);
+        float angleRad = Mathf.Atan2(mousePos.y - transform.position.y, mousePos.x - transform.position.x);
+        float angleDegree = (180 / Mathf.PI) * angleRad - 90;
+
+        transform.rotation = Quaternion.Euler(0f, 0f, angleDegree);
     }
 
     void StaminaBar()
@@ -78,11 +84,12 @@ public class PlayerMovement : MonoBehaviour
 
     }
 
-    void OnRotate()
-    {
+     void OnRotate()
+     {
         rotateInput = rotateAction.ReadValue<float>();
-        transform.Rotate(Vector3.forward * rotateInput * rotateSpeed * Time.deltaTime);
-    }
+         transform.Rotate(Vector3.forward * rotateInput * rotateSpeed * Time.deltaTime);
+     }
+
 
     void OnAttack(InputValue value)
     {
