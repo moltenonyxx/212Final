@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: e7f7b81ef815dbd4a973a187f9cfbb71
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2343367511508148341
+    second: Assault-Class Sprite Sheet Clean_0
+  - first:
+      213: 257330293635928634
+    second: Assault-Class Sprite Sheet Clean_1
+  - first:
+      213: 1210295680672657022
+    second: Assault-Class Sprite Sheet Clean_2
+  - first:
+      213: 8335746909967136125
+    second: Assault-Class Sprite Sheet Clean_3
+  - first:
+      213: -1879030309655592769
+    second: Assault-Class Sprite Sheet Clean_4
+  - first:
+      213: 2810210571372590118
+    second: Assault-Class Sprite Sheet Clean_5
+  - first:
+      213: -3133107481455926788
+    second: Assault-Class Sprite Sheet Clean_6
+  - first:
+      213: -5552433492731150999
+    second: Assault-Class Sprite Sheet Clean_7
+  - first:
+      213: -3870523649340096345
+    second: Assault-Class Sprite Sheet Clean_8
+  - first:
+      213: 9119836612850124060
+    second: Assault-Class Sprite Sheet Clean_9
+  - first:
+      213: 8547701944780669725
+    second: Assault-Class Sprite Sheet Clean_10
+  - first:
+      213: 2121016266802836055
+    second: Assault-Class Sprite Sheet Clean_11
+  - first:
+      213: -8357416431921293310
+    second: Assault-Class Sprite Sheet Clean_12
+  - first:
+      213: 3638363221675714065
+    second: Assault-Class Sprite Sheet Clean_13
+  - first:
+      213: -3493392030903143246
+    second: Assault-Class Sprite Sheet Clean_14
+  - first:
+      213: -2548930721055521059
+    second: Assault-Class Sprite Sheet Clean_15
+  - first:
+      213: 3424166144975831860
+    second: Assault-Class Sprite Sheet Clean_16
+  - first:
+      213: 2621232101986866680
+    second: Assault-Class Sprite Sheet Clean_17
+  - first:
+      213: -7360390632587665657
+    second: Assault-Class Sprite Sheet Clean_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1382
+        width: 160
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f9d5af9afaa7fd0800000000000000
+      internalID: -2343367511508148341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_1
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1382
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32dd16e988329300800000000000000
+      internalID: 257330293635928634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1154
+        width: 160
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7eeea75285dbc010800000000000000
+      internalID: 1210295680672657022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_3
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1154
+        width: 160
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75b62266a58ea370800000000000000
+      internalID: 8335746909967136125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_4
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 925
+        width: 203
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb049ce83e75ce5e0800000000000000
+      internalID: -1879030309655592769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_5
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 925
+        width: 189
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624f5b220afdff620800000000000000
+      internalID: 2810210571372590118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_6
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 697
+        width: 160
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf163b47857f484d0800000000000000
+      internalID: -3133107481455926788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 697
+        width: 160
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d37ca082bc1f2b0800000000000000
+      internalID: -5552433492731150999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 469
+        width: 174
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0c5527f33294ac0800000000000000
+      internalID: -3870523649340096345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_9
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 469
+        width: 189
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c158886941b209e70800000000000000
+      internalID: 9119836612850124060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_10
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 469
+        width: 175
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13419091a98f9670800000000000000
+      internalID: 8547701944780669725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_11
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 241
+        width: 174
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752bb999e0d5f6d10800000000000000
+      internalID: 2121016266802836055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_12
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 241
+        width: 189
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208915fd80e740c80800000000000000
+      internalID: -8357416431921293310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_13
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 241
+        width: 203
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116a3dfb2101e7230800000000000000
+      internalID: 3638363221675714065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_14
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 241
+        width: 203
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b476d8e47af48fc0800000000000000
+      internalID: -3493392030903143246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_15
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 241
+        width: 203
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6c766930160acd0800000000000000
+      internalID: -2548930721055521059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_16
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 13
+        width: 174
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433043387f4158f20800000000000000
+      internalID: 3424166144975831860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_17
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 13
+        width: 175
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f517c875bc706420800000000000000
+      internalID: 2621232101986866680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assault-Class Sprite Sheet Clean_18
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 13
+        width: 160
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fdf7877b3aad990800000000000000
+      internalID: -7360390632587665657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Assault-Class Sprite Sheet Clean_0: -2343367511508148341
+      Assault-Class Sprite Sheet Clean_1: 257330293635928634
+      Assault-Class Sprite Sheet Clean_10: 8547701944780669725
+      Assault-Class Sprite Sheet Clean_11: 2121016266802836055
+      Assault-Class Sprite Sheet Clean_12: -8357416431921293310
+      Assault-Class Sprite Sheet Clean_13: 3638363221675714065
+      Assault-Class Sprite Sheet Clean_14: -3493392030903143246
+      Assault-Class Sprite Sheet Clean_15: -2548930721055521059
+      Assault-Class Sprite Sheet Clean_16: 3424166144975831860
+      Assault-Class Sprite Sheet Clean_17: 2621232101986866680
+      Assault-Class Sprite Sheet Clean_18: -7360390632587665657
+      Assault-Class Sprite Sheet Clean_2: 1210295680672657022
+      Assault-Class Sprite Sheet Clean_3: 8335746909967136125
+      Assault-Class Sprite Sheet Clean_4: -1879030309655592769
+      Assault-Class Sprite Sheet Clean_5: 2810210571372590118
+      Assault-Class Sprite Sheet Clean_6: -3133107481455926788
+      Assault-Class Sprite Sheet Clean_7: -5552433492731150999
+      Assault-Class Sprite Sheet Clean_8: -3870523649340096345
+      Assault-Class Sprite Sheet Clean_9: 9119836612850124060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

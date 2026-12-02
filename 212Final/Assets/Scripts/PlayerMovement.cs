@@ -8,6 +8,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float moveSpeed = 5.5f;
     [SerializeField] float sprintSpeed = 11f;
     [SerializeField] float maxStamina = 100f;
+    [SerializeField] SpriteRenderer spriteRenderer;
+    [SerializeField] Animator animator;
     float currentStamina;
     bool isSprinting;
     private Camera cam;
@@ -15,6 +17,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float stamRegen = 2.5f;
     [SerializeField] float stamRegenDelay = 1.2f;
     float stamRegenTimer;
+    float xPosLastFrame;
 
     [SerializeField] Transform gun;
     [SerializeField] GameObject bullet;
@@ -46,11 +49,9 @@ public class PlayerMovement : MonoBehaviour
         MovePlayer();
         StaminaBar();
         OnRotate();
-        Vector3 mousePos = (Vector2)cam.ScreenToWorldPoint(Input.mousePosition);
-        float angleRad = Mathf.Atan2(mousePos.y - transform.position.y, mousePos.x - transform.position.x);
-        float angleDegree = (180 / Mathf.PI) * angleRad - 90;
+        flipPlayer();
 
-        transform.rotation = Quaternion.Euler(0f, 0f, angleDegree);
+
     }
 
     void StaminaBar()
@@ -82,6 +83,15 @@ public class PlayerMovement : MonoBehaviour
         currentStamina = Mathf.Clamp(currentStamina, 0, maxStamina);
         transform.position += moveVector * currentSpeed * Time.deltaTime;
 
+        if (currentSpeed != 0)
+        {
+            animator.SetBool("isRunning", true);
+        }
+        else
+        {
+            animator.SetBool("isRunning", false);
+        }
+
     }
 
      void OnRotate()
@@ -94,5 +104,18 @@ public class PlayerMovement : MonoBehaviour
     void OnAttack(InputValue value)
     {
         Instantiate(bullet, gun.position, gun.rotation);
+    }
+
+    void flipPlayer()
+    {
+        if(transform.position.x > xPosLastFrame)
+        {
+            spriteRenderer.flipX = false;
+        }
+        else if (transform.position.x < xPosLastFrame)
+        {
+            spriteRenderer.flipX = true;
+        }
+        xPosLastFrame = transform.position.x;
     }
 }
