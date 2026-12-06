@@ -51,10 +51,10 @@ public class EnemyCounter : MonoBehaviour
 
         for (int i = 0; i < 2; i++)
         {
-            waveCompleteText.enabled = true;
+            waveCompleteText.enabled = false;
             yield return new WaitForSeconds(1f);
 
-            waveCompleteText.enabled = false;
+            waveCompleteText.enabled = true;
             yield return new WaitForSeconds(1f);
         }
         waveCompleteText.gameObject.SetActive(false);
