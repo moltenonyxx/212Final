@@ -1,3 +1,4 @@
+using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 
 public class PlayerBullet : MonoBehaviour
@@ -6,6 +7,7 @@ public class PlayerBullet : MonoBehaviour
     [SerializeField] int pointsforEnemyKill = 50;
     float xSpeed;
     Rigidbody2D bulletRb;
+
 
     PlayerMovement player;
     EnemyCounter enemyCounter;
@@ -19,6 +21,7 @@ public class PlayerBullet : MonoBehaviour
 
     void Update()
     {
+       
         bulletRb.linearVelocity = transform.up * bulletSpeed;
         bulletRb.transform.rotation = transform.rotation;
         

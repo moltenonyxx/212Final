@@ -10,8 +10,12 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float maxStamina = 100f;
     [SerializeField] SpriteRenderer spriteRenderer;
     [SerializeField] Animator animator;
+
+    AudioManager audioManager;
     float currentStamina;
     bool isSprinting;
+    private Camera mainCamera;
+    private Vector3 mousePos;
     private Camera cam;
     [SerializeField] float stamDrain = 5f;
     [SerializeField] float stamRegen = 2.5f;
@@ -42,6 +46,8 @@ public class PlayerMovement : MonoBehaviour
             staminaSlider.maxValue = maxStamina;
             staminaSlider.value = maxStamina;
         }
+
+        audioManager = FindFirstObjectByType<AudioManager>(); 
     }
 
     void Update()
@@ -104,6 +110,7 @@ public class PlayerMovement : MonoBehaviour
     void OnAttack(InputValue value)
     {
         Instantiate(bullet, gun.position, gun.rotation);
+        audioManager.PlayShootingSFX();
     }
 
     void flipPlayer()
