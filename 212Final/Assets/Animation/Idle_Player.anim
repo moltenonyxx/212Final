@@ -6,7 +6,7 @@ AnimationClip:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Idle
+  m_Name: Idle_Player
   serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
@@ -20,8 +20,6 @@ AnimationClip:
   m_PPtrCurves:
   - serializedVersion: 2
     curve:
-    - time: 0
-      value: {fileID: -2343367511508148341, guid: e7f7b81ef815dbd4a973a187f9cfbb71, type: 3}
     - time: 0.43333334
       value: {fileID: 257330293635928634, guid: e7f7b81ef815dbd4a973a187f9cfbb71, type: 3}
     - time: 0.78333336
@@ -49,7 +47,6 @@ AnimationClip:
       isSerializeReferenceCurve: 0
       metaData: 0
     pptrCurveMapping:
-    - {fileID: -2343367511508148341, guid: e7f7b81ef815dbd4a973a187f9cfbb71, type: 3}
     - {fileID: 257330293635928634, guid: e7f7b81ef815dbd4a973a187f9cfbb71, type: 3}
     - {fileID: -2343367511508148341, guid: e7f7b81ef815dbd4a973a187f9cfbb71, type: 3}
   m_AnimationClipSettings:

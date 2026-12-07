@@ -110,7 +110,7 @@ public class PlayerMovement : MonoBehaviour
     void OnAttack(InputValue value)
     {
         Instantiate(bullet, gun.position, gun.rotation);
-        audioManager.PlayShootingSFX();
+        audioManager.playShootingClip();
     }
 
     void flipPlayer()
