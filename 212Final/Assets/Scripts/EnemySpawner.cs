@@ -13,15 +13,13 @@ public class EnemySpawner : MonoBehaviour
 
     void Start()
     {
-
+        isLooping = true;
         enemyCounter = FindFirstObjectByType<EnemyCounter>();
         StartCoroutine(SpawnEnemies());
     }
 
     IEnumerator SpawnEnemies()
     {
-        do
-        {
             foreach (WaveSetup wave in waveSetup)
             {
                 currentWave = wave;
@@ -40,7 +38,8 @@ public class EnemySpawner : MonoBehaviour
                 yield return new WaitForSeconds(timeBetweenWaves);
 
             }
-        } while (isLooping);
+        
+        isLooping = false;
 
     }
 

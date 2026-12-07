@@ -1,5 +1,6 @@
 using System.Collections;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -10,9 +11,10 @@ public class EnemyCounter : MonoBehaviour
     [SerializeField] TMP_Text waveCompleteText;
     EnemySpawner enemySpawner;
     MainMenu mainMenu;
-
+    bool levelEnding = false;
     void Start()
     {
+        waveCompleteText.enabled = false;
         enemySpawner = FindFirstObjectByType<EnemySpawner>();
         mainMenu = FindFirstObjectByType<MainMenu>();
         
@@ -35,29 +37,34 @@ public class EnemyCounter : MonoBehaviour
         {
             enemiesAlive = 0;
         }
+        Debug.Log("Enemies Alive: " + enemiesAlive);
     }
 
     public void EndLevelCheck()
     {
-        if(enemySpawner.isLooping = false || enemiesAlive == 0)
+        if (!levelEnding && !enemySpawner.isLooping && enemiesAlive == 0)
         {
+            Debug.Log("LEVEL COMPLETE - Loading next scene");
+
+            levelEnding = true;
             StartCoroutine(ShowWaveComplete());
         }
     }
 
     IEnumerator ShowWaveComplete()
     {
-        waveCompleteText.gameObject.SetActive(true);
-
-        for (int i = 0; i < 2; i++)
+        waveCompleteText.enabled = true;
+        yield return new WaitForSeconds(3f);
+        waveCompleteText.enabled = false;
+        int currentScene = SceneManager.GetActiveScene().buildIndex;
+        int lastScene = SceneManager.sceneCountInBuildSettings - 1;
+        if (currentScene < lastScene)
         {
-            waveCompleteText.enabled = false;
-            yield return new WaitForSeconds(1f);
-
-            waveCompleteText.enabled = true;
-            yield return new WaitForSeconds(1f);
+            SceneManager.LoadScene(currentScene + 1);
         }
-        waveCompleteText.gameObject.SetActive(false);
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        else
+        {
+            Application.Quit();
+        }
     }
 }

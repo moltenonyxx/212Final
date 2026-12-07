@@ -34,10 +34,6 @@ public class PlayerBullet : MonoBehaviour
             FindFirstObjectByType<GameSession>().AddToScore(pointsforEnemyKill);
             enemyCounter.EnemyDestroyed();
             Destroy(other.gameObject);
-            if (enemyCounter.enemiesAlive == 0)
-            {
-                Debug.Log("All enemies destroyed!");
-            }
         }
         Destroy(gameObject);
     }
