@@ -23,7 +23,7 @@ public class AudioManager : MonoBehaviour
     public void playShootingClip()
     {
         PlayAudioClip(shootingClip, shootingVolume);
-    }
+    } 
     public void playDamageClip()
     {
         PlayAudioClip(damageClip, damageVolume);

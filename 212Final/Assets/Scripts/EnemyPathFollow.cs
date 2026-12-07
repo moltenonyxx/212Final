@@ -5,6 +5,7 @@ public class EnemyPathFollow : MonoBehaviour
     EnemySpawner enemySpawner;
     WaveSetup waveSetup;
     Transform[] waypoints;
+    
     int waypointIndex = 0;
     void Start()
     {
@@ -35,5 +36,6 @@ public class EnemyPathFollow : MonoBehaviour
         {
             waypointIndex = 0;
         }
+        
     }
 }
